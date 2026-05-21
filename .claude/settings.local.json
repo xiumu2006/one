@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd \"d:\\\\cc\\\\链接\")",
+      "Bash(echo \"exit code: $?\")",
+      "Bash(curl -sL \"https://my.feishu.cn/wiki/Takxwov60iO5OOkOmpEcpOGynac\" --max-time 15)",
+      "Bash(pip3 list *)",
+      "Bash(pip3 install *)",
+      "Bash(where python *)",
+      "Bash(where python3 *)",
+      "Bash(where pip *)",
+      "Bash(git --version)",
+      "WebSearch",
+      "WebFetch(domain:desktop.github.com)",
+      "Bash(cd /tmp)",
+      "Bash(curl -L -o \"Git-2.54.0-64-bit.exe\" \"https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/Git-2.54.0-64-bit.exe\" --progress-bar)",
+      "Bash(curl -L -o \"GitHubDesktopSetup-x64.exe\" \"https://central.github.com/deployments/desktop/desktop/latest/win32\" --progress-bar)",
+      "Bash(start /wait \"\" \"C:\\\\Users\\\\Administrator\\\\.claude\\\\projects\\\\D--cc\\\\83d54ebb-bedb-4ee4-99be-ec74d45423db\\\\tool-results\\\\b1iwvpgw7.txt\" /S)",
+      "Bash(echo \"Done: $?\")",
+      "Bash(ls -la /tmp/GitHubDesktop*.exe)",
+      "Read(//c/Users/Administrator/AppData/Local/Temp/**)",
+      "Bash(/c/Users/Administrator/AppData/Local/Temp/GitHubDesktopSetup-x64.exe *)",
+      "Read(//c/Users/Administrator/.claude/**)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File create_shortcut.ps1)",
+      "Bash(powershell.exe *)",
+      "Bash(git config *)",
+      "Bash(gh --version)",
+      "Bash(curl -L -o \"gh-cli.msi\" \"https://github.com/cli/cli/releases/download/v2.67.0/gh_2.67.0_windows_amd64.msi\" --progress-bar)",
+      "Bash(msiexec /i \"gh-cli.msi\" /quiet /norestart)",
+      "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" --version)",
+      "Bash(\"/c/Program Files \\(x86\\)/GitHub CLI/gh.exe\" --version)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Bash(find /c -name \"gh.exe\" -maxdepth 5)",
+      "Bash(find /c -path \"*/GitHub CLI/*\" -maxdepth 5)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
